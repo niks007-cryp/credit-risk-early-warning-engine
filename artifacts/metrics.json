@@ -1,0 +1,13 @@
+{
+  "roc_auc": 0.6546610169491525,
+  "pr_auc": 0.4288186200104261,
+  "brier": 0.22893714653981442,
+  "threshold": 0.28500000000000003,
+  "recall": 0.940677966101695,
+  "precision": 0.33893129770992364,
+  "false_positive_rate": 0.8424124513618677,
+  "random_seed": 42,
+  "test_size": 0.25,
+  "training_rows": 2250,
+  "holdout_rows": 750
+}
